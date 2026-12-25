@@ -11,14 +11,14 @@ Ask Claude something like:
 **Claude Code**, for all your projects:
 
 ```bash
-git clone https://github.com/aradhyap21/vice-code-security.git
+git clone https://github.com/aradhyap21/vibe-code-security.git
 mkdir -p ~/.claude/skills
-cp -r vice-code-security/skills/vibe-code-security ~/.claude/skills/
+cp -r vibe-code-security/skills/vibe-code-security ~/.claude/skills/
 ```
 
 For one project only, copy it to `.claude/skills/` inside that project instead.
 
-**Claude app:** download [`vibe-code-security.skill`](https://github.com/aradhyap21/vice-code-security/raw/main/vibe-code-security.skill) and upload it where you manage your skills, if your plan and organization allow it.
+**Claude app:** download [`vibe-code-security.skill`](https://github.com/aradhyap21/vibe-code-security/raw/main/vibe-code-security.skill) and upload it where you manage your skills, if your plan and organization allow it.
 
 ## What it checks
 
@@ -40,7 +40,7 @@ For one project only, copy it to `.claude/skills/` inside that project instead.
 The scanner needs only Python 3.9 or later. It reads files, sends nothing anywhere, and redacts the secrets it recognizes.
 
 ```bash
-cd vice-code-security/skills/vibe-code-security
+cd vibe-code-security/skills/vibe-code-security
 python3 scripts/scan.py /path/to/app              # leads for all 38 checks
 python3 scripts/scan.py --bundle /path/to/dist    # secrets shipped to browsers
 ```
